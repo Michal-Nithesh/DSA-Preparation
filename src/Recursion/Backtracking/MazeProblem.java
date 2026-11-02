@@ -1,9 +1,9 @@
-package Recursion;
+package Recursion.Backtracking;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 
-public class Backtracking {
+public class MazeProblem {
     public static void main(String[] args){
 //        System.out.println(count(3, 3));
 //        permutation("", "ABC");

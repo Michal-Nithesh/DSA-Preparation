@@ -32,5 +32,6 @@ public class ExceptionHandling {
         //  throw new ArithmeticException(); // This will throw null
         throw new ArithmeticException("Please don't divide by 0");
         }
+        return a / b;
     }
 }
