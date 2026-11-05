@@ -4,19 +4,13 @@ package Recursion.Backtracking;
 public class NKnights {
 
     public static void main(String[] args) {
-
-        int n = 4; // Size of the chessboard
+        int n = 4;
         boolean[][] board = new boolean[n][n];
-
-        // Place 4 knights on a 4x4 chessboard
         Knights(board, 0, 0, 4);
     }
 
-    // Recursive function to place N knights on the chessboard
     public static void Knights(boolean[][] board, int row, int col, int knights) {
-
-        // Base case: All knights have been placed successfully
-        if (knights == 0) {
+        if (knights == 0) { // Base case: All knights have been placed successfully
             display(board);
             System.out.println();
             return;

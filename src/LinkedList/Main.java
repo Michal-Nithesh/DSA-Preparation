@@ -20,14 +20,11 @@ public class Main {
         second.next = third;
 
         Node head = first;
-
         Node current = head;
-
         while (current != null) {
             System.out.print(current.data + " -> ");
             current = current.next;
         }
-
         System.out.println("null");
     }
 }

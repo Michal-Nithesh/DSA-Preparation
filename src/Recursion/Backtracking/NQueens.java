@@ -57,11 +57,8 @@ public class NQueens {
     }
 
     private static boolean isSafe(boolean[][] board, int row, int col) {
-
         // CHECK COLUMN:
-        // Check whether any queen already exists in this column.
-        // We only need to check previous rows because
-        // queens are placed from top to bottom.
+        // Check whether any queen already exists in this column, We only need to check previous rows because, queens are placed from top to bottom.
         for(int i = 0; i < board.length; i++) {
             if(board[i][col]) {
                 return false;
