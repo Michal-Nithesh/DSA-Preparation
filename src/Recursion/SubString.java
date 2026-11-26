@@ -2,10 +2,10 @@ package Recursion;
 
 public class SubString {
     public static void main(String[] args){
-//        skip("", "bacddacb");
+        skip("", "bacddacb");
 //        System.out.println(skipReturn("bacdacad"));
 //        System.out.println(doNotAddApple("bsappledca"));
-        System.out.println(skipAppNotApple("bsappledcapp"));
+//        System.out.println(skipAppNotApple("bsappledcapp"));
     }
     public static void skip(String process, String unprocess){
         if(unprocess.isEmpty()){

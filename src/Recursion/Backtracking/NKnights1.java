@@ -1,7 +1,7 @@
 
 package Recursion.Backtracking;
 
-public class NKnights {
+public class NKnights1 {
 
     public static void main(String[] args) {
         int n = 4;
@@ -27,7 +27,7 @@ public class NKnights {
             return;
         }
 
-        // OPTION 1: Place a knight at the current position
+        //Place a knight at the current position
         if (isSafe(board, row, col)) {
 
             board[row][col] = true;
@@ -39,7 +39,7 @@ public class NKnights {
             board[row][col] = false;
         }
 
-        // OPTION 2: Skip the current cell
+        //Skip the current cell
         Knights(board, row, col + 1, knights);
     }
 

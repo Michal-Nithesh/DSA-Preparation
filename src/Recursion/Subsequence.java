@@ -5,7 +5,7 @@ import java.util.List;
 
 public class Subsequence {
     public static void main(String[] args){
-//        subsequence("abc", 0, new ArrayList<>());
+        subsequence("abc", 0, new ArrayList<>());
 //        combinationsOfPhoneNumber("", "12");
     }
     public static void subsequent(String process, String unprocess){

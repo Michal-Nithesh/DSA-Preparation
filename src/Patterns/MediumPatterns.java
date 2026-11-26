@@ -6,7 +6,7 @@ public class MediumPatterns {
 //        InvertedStarPyramid(5);
 //        DiamondStarPatternMethodI(5);
 //        DiamondStarPatternMethodII(5);
-//        HalfDiamondStarPattern(6);
+        HalfDiamondStarPattern(6);
 //        BinaryNumberTrianglePattern(5);
 //        NumberCrownPattern(5);
 //        IncreasingNumberTrianglePattern(5);

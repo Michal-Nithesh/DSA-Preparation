@@ -1,12 +1,12 @@
 package LinkedList;
 
-public class LL {
+public class SLL {
 
     private Node head;
     private Node tail;
 
     private int size;
-    public LL(){
+    public SLL(){
         this.size = 0;
     }
 

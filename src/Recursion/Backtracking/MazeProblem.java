@@ -21,7 +21,7 @@ public class MazeProblem {
                 {true, true, true},
         };
 //        pathWithRestriction("", board, 0, 0);
-//        allPath("", board, 0, 0);
+        allPath("", board, 0, 0);
         int[][] pathBoard = new int[board.length][board[0].length];
         printAllPath("", board, 0, 0, pathBoard, 1);
     }
@@ -102,7 +102,7 @@ public class MazeProblem {
             list.addAll(printDigonal(process + 'V', row - 1, column)); // V => Vertical
         }
         if(column > 1){
-            list.addAll(printDigonal(process + 'H', row, column -1)); // H => Horizontal
+            list.addAll(printDigonal(process + 'H', row, column - 1)); // H => Horizontal
         }
         return list;
     }
