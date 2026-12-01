@@ -4,16 +4,29 @@ import java.util.Arrays;
 
 public class MathProblems {
     public static void main(String[] args){
-//        System.out.println(countDigit(473));
+//        System.out.println(countAllDigit(473));
+//        System.out.println(countOddDigit(25));
+        System.out.println(largestDigit(99));
 //        System.out.println(reverseNumber(536));
 //        System.out.println(isPalindrome(104));
 //        System.out.println(isArmstrong(153));
-        System.out.println(Arrays.toString(divisors(6)));
+//        System.out.println(Arrays.toString(divisors(6)));
     }
-    public static int countDigit(int n) {
+    public static int countALlDigit(int n) {
         int count = 0;
         while(n > 0){
             count++;
+            n = n / 10;
+        }
+        return count;
+    }
+    public static int countOddDigit(int n){
+        int count = 0;
+        while(n > 0){
+            int lastDigit = n % 10;
+            if((lastDigit & 1) == 1){
+                count++;
+            }
             n = n / 10;
         }
         return count;
@@ -34,6 +47,32 @@ public class MathProblems {
         int reverse = reverseNumber(n);
         return reverse == n;
     }
+    public static int largestDigit(int n){
+        int large = 0;
+        while(n > 0){
+            int lastDigit = n % 10;
+            large = Math.max(large, lastDigit);
+            n = n / 10;
+        }
+        return large;
+    }
+    public static int factorial(int n) {
+        int fact = 1;
+        if(n <= 1){
+            return 1;
+        }
+        for (int i = 2; i <= n; i++) {
+            fact *= i;
+        }
+        return fact;
+    }
+    public static int factorialRec(int n) {
+        if(n <= 1){
+            return n;
+        }
+        return factorialRec(n - 1) + factorialRec(n - 2);
+    }
+
     public static boolean isArmstrong(int n) {
         int get = check(n);
         if(get == n){

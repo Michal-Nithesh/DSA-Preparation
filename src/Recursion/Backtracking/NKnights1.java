@@ -15,37 +15,29 @@ public class NKnights1 {
             System.out.println();
             return;
         }
-
         // Base case: All cells have been checked
         if (row == board.length - 1 && col == board[0].length) {
             return;
         }
-
         // If we reach the end of a row, move to the next row
         if (col == board[0].length) {
             Knights(board, row + 1, 0, knights);
             return;
         }
-
         //Place a knight at the current position
         if (isSafe(board, row, col)) {
-
             board[row][col] = true;
-
             // Recursively place the remaining knights
             Knights(board, row, col + 1, knights - 1);
-
             // Backtracking: Remove the knight
             board[row][col] = false;
         }
-
         //Skip the current cell
         Knights(board, row, col + 1, knights);
     }
 
     // Checks whether placing a knight at the given position is safe
     private static boolean isSafe(boolean[][] board, int row, int col) {
-
         // All 8 possible moves of a knight
         int[][] moves = {
                 {-2, -1},
@@ -57,41 +49,31 @@ public class NKnights1 {
                 { 2, -1},
                 { 2,  1}
         };
-
         // Check whether any existing knight can attack this position
         for (int[] move : moves) {
-
             int r = row + move[0];
             int c = col + move[1];
-
             // Check board boundaries and whether a knight exists
-            if (r >= 0 && r < board.length &&
-                    c >= 0 && c < board[0].length) {
-
+            if (r >= 0 && r < board.length && c >= 0 && c < board[0].length) {
                 if (board[r][c]) {
                     return false;
                 }
             }
         }
-
         // No knight can attack this position
         return true;
     }
 
     // Displays the chessboard
     public static void display(boolean[][] board) {
-
         for (boolean[] row : board) {
-
             for (boolean cell : row) {
-
                 if (cell) {
                     System.out.print("K ");
                 } else {
                     System.out.print("X ");
                 }
             }
-
             System.out.println();
         }
     }
