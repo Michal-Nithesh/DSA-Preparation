@@ -89,21 +89,34 @@ public class MathProblems {
         }
         return sum;
     }
-    public static int[] divisors(int n) {
-        int count = 0;
-        int index = 0;
-        for(int i = 1; i <= n; i++){
+    // Brute force
+    public static boolean isPerfect(int n) {
+        int sum = 0;
+        if(n <= 1){
+            return false;
+        }
+        for(int i = 1; i < n; i++){
             if(n % i == 0){
-                count++;
+                sum += i;
             }
         }
-        int[] arr = new int[count];
-        for(int i = 1; i <= n; i++){
+        return sum == n;
+    }
+    // Optimal solution
+    public static boolean isPerfect2(int n){
+        int sum = 0;
+        if(n <= 1){
+            return false;
+        }
+        for(int i = 2; i * i < n; i++){
             if(n % i == 0){
-                arr[index] = i;
-                index++;
+                if(i * i == n){
+                    sum += i;
+                } else {
+                    sum = i + (n / i);
+                }
             }
         }
-        return arr;
+        return sum == n;
     }
 }
