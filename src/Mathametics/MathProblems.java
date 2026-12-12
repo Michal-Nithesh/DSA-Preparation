@@ -1,6 +1,6 @@
 package Mathametics;
 
-import java.util.Arrays;
+import static Mathametics.GCD.GCDMethodIII;
 
 public class MathProblems {
     public static void main(String[] args){
@@ -119,4 +119,23 @@ public class MathProblems {
         }
         return sum == n;
     }
+
+    public static int LCMMethodI(int n1, int n2) {
+        int max = Math.max(n1, n2);
+
+        for (int i = max; i <= n1 * n2; i++) {
+            if (i % n1 == 0 && i % n2 == 0) {
+                return i;
+            }
+        }
+
+        return -1;
+    }
+    public static int LCMMethodII(int n1, int n2) {
+        return (n1 / GCDMethodIII(n1, n2)) * n2;
+    }
+
+//    public int[] divisors(int n) {
+//
+//    }
 }

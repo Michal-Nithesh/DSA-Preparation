@@ -1,6 +1,6 @@
 package OOPs.Properties.Inheritance;
 
-//    2. Multilevel Inheritance — University 🎓
+//    2. Multilevel Inheritance — University
 //    Create:
 //      Person
 //        ↓
