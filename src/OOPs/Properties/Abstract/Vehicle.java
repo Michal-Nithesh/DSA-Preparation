@@ -8,7 +8,7 @@ public abstract  class Vehicle {
         System.out.println("Vehicle constructor");
     }
 
-    //  An abstract class can have abstract and concrete methods
+    //  An abstract class can have "abstract" and "concrete" methods
 
     // Valid => No body
     abstract void start(); // Abstract method
@@ -20,9 +20,10 @@ public abstract  class Vehicle {
         System.out.println("Vehicle is Stopped");
     }
 
-    abstract void method();
     // If a class contains an abstract method, the class must be abstract
+    abstract void method();
 }
+
 //  abstract class Vehicle — you cannot create a Vehicle object directly.
 //  abstract void start(); — declares behavior without implementing it.
 //  void stop() — provides a common implementation that subclasses can inherit.

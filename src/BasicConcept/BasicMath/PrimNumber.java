@@ -1,4 +1,4 @@
-package Mathametics;
+package BasicConcept.BasicMath;
 
 public class PrimNumber {
     public static void main(String[] args){
